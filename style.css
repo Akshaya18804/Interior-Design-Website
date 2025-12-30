@@ -1,0 +1,191 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500&display=swap');
+
+body {
+  font-family: 'Inter', sans-serif;
+  margin: 0; padding: 0;
+  background: #f1f5f9;
+  color: #333;
+  scroll-behavior: smooth;
+}
+
+
+h1, h2, h3, h4, h5 {
+  font-family: 'Playfair Display', serif;
+  color: #f1e12b;
+  margin-bottom: 0.5rem;
+}
+
+p {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: gray;
+}
+
+.navbar {
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-brand {
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.nav-link {
+  color: #e0e0e0 !important;
+  font-weight: 500;
+  margin: 0 0.5rem;
+  transition: color 0.3s;
+}
+
+.nav-link:hover {
+  color: #ffd54f !important;
+}
+
+#hero {
+  position: relative;
+  height: 90vh;
+  background-position: center center;
+  background-size: cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #fff;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.5);
+}
+
+#hero h1 {
+  font-size: 3.5rem;
+}
+
+#hero p {
+  font-size: 1.3rem;
+  margin: 10px 0 30px;
+}
+
+#hero .btn {
+  padding: 12px 30px;
+  font-weight: 600;
+  font-size: 1.1rem;
+  border-radius: 30px;
+  transition: background 0.3s, transform 0.3s;
+}
+
+#hero .btn:hover {
+  background: #ffd54f;
+  color: #333;
+  transform: translateY(-3px);
+}
+
+.container h2, .bg-light h2, #location h3 {
+  font-size: 2rem;
+  color: #1a1a1a;
+  margin-bottom: 1.5rem;
+}
+
+.bg-light {
+  background: #ffd54f !important;
+  color: #1a1a1a;
+}
+
+.bg-light .bi {
+  color: #333;
+}
+
+.bg-light h5 {
+  margin-top: 10px;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+#services img {
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+  transition: transform 0.3s, filter 0.3s;
+}
+
+#services img:hover {
+  transform: scale(1.05);
+  filter: brightness(1.1);
+}
+
+#portfolio img {
+  border-radius: 8px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#portfolio img:hover {
+  transform: scale(1.03);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+
+#contact h3 {
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+}
+
+#contact .form-control {
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+#contact .btn {
+  padding: 10px 25px;
+  border-radius: 30px;
+  font-weight: 500;
+}
+
+#contact .btn:hover {
+  background: #ffd54f;
+  color: #333;
+}
+
+#location .embed-responsive {
+  border: 5px solid #ffd54f;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.bg-dark.text-light .btn {
+  background: #ffd54f;
+  color: #1a1a1a;
+}
+
+.bg-dark.text-light .btn:hover {
+  background: #e6c84f;
+  color: #1a1a1a;
+}
+
+footer {
+  background: #1a1a1a;
+  color: #ccc;
+  font-size: 0.9rem;
+}
+
+footer p {
+  margin: 0;
+  letter-spacing: 0.5px;
+}
+
+.bi {
+  font-size: 1.4rem;
+  transition: transform 0.3s, color 0.3s;
+}
+
+.bi:hover {
+  transform: scale(1.2);
+  color: #ffd54f;
+}
+
+@media (max-width: 768px) {
+  #hero h1 {
+    font-size: 2.4rem;
+  }
+  #hero p {
+    font-size: 1rem;
+  }
+  .navbar-brand {
+    font-size: 1.5rem;
+  }
+}
